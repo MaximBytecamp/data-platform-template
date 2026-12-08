@@ -18,3 +18,4 @@
 | [`zanyatie-06-praktikum-analitik`](zanyatie-06-praktikum-analitik/) | Занятие 6 · Практикум «Аналитик данных: первая неделя» | ссылка на практикум |
 | [`zanyatie-07-praktikum-indeksy`](zanyatie-07-praktikum-indeksy/) | Занятие 7 · Практикум «Инженер платформы: индексы журнала» | ссылки на практикум и главу справочника |
 | [`zanyatie-08-praktikum-konveyer`](zanyatie-08-praktikum-konveyer/) | Занятие 8 · Практикум «Аналитик витрины: конвейеры агрегации» | ссылки на практикум и главы справочника |
+| [`zanyatie-09-clickhouse-analitika`](zanyatie-09-clickhouse-analitika/) | Занятие 9 · Аналитика заказов в ClickHouse и PostgreSQL | практика, стенд и файлы сравнения |
